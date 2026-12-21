@@ -1,0 +1,274 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #2a2440;
+  background: #f1edf8;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background:
+    radial-gradient(circle at 85% 8%, rgba(224, 132, 166, 0.22), transparent 25%),
+    linear-gradient(145deg, #f1edf8, #e7eefb);
+}
+
+.app-card {
+  width: min(1100px, 100%);
+  padding: clamp(24px, 5vw, 48px);
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(42, 36, 64, 0.08);
+  border-radius: 28px;
+  box-shadow: 0 24px 70px rgba(67, 55, 105, 0.12);
+}
+
+.app-header {
+  max-width: 690px;
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  color: #b95d85;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 8px 0;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2rem, 7vw, 3.5rem);
+  line-height: 1.05;
+}
+
+.app-header > p:last-child {
+  color: #726c82;
+  line-height: 1.7;
+}
+
+.note-form {
+  display: grid;
+  gap: 12px;
+  padding: 22px;
+  margin-bottom: 24px;
+  background: #f6f3fb;
+  border: 1px solid #e5dfef;
+  border-radius: 18px;
+}
+
+.form-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+h2 {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  font-size: 1.25rem;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 13px 15px;
+  color: #2a2440;
+  background: #fff;
+  border: 1px solid #d8d1e4;
+  border-radius: 12px;
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+  line-height: 1.55;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #8d67af;
+  box-shadow: 0 0 0 3px rgba(141, 103, 175, 0.14);
+}
+
+.form-footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+}
+
+.form-footer button,
+.note-actions button {
+  padding: 12px 18px;
+  color: #fff;
+  background: #8d67af;
+  border: 0;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.text-button {
+  padding: 6px;
+  color: #8d67af;
+  background: transparent;
+  border: 0;
+  font-weight: 700;
+}
+
+.search-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(180px, 1fr);
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.search-bar label {
+  display: grid;
+  gap: 7px;
+  color: #726c82;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.note-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.note-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 230px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e5dfef;
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(67, 55, 105, 0.06);
+}
+
+.note-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.category-pill {
+  display: inline-block;
+  max-width: 140px;
+  padding: 5px 9px;
+  overflow: hidden;
+  color: #73508f;
+  background: #eee5f6;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.note-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.note-actions button {
+  padding: 7px 9px;
+  color: #73508f;
+  background: #f3eef8;
+  border-radius: 9px;
+  font-size: 0.78rem;
+}
+
+.note-actions .danger {
+  color: #b84b45;
+  background: #fdeeed;
+}
+
+.note-card h3 {
+  margin: 22px 0 10px;
+  overflow-wrap: anywhere;
+  font-family: 'Manrope', sans-serif;
+  font-size: 1.25rem;
+}
+
+.note-card p {
+  margin: 0 0 18px;
+  color: #625c70;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.note-card time {
+  margin-top: auto;
+  color: #958da1;
+  font-size: 0.78rem;
+}
+
+.empty-state {
+  padding: 38px;
+  margin: 0;
+  color: #726c82;
+  background: #f6f3fb;
+  border-radius: 18px;
+  text-align: center;
+}
+
+@media (max-width: 850px) {
+  .note-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .app-shell {
+    padding: 14px;
+  }
+
+  .app-card {
+    padding: 24px 18px;
+    border-radius: 22px;
+  }
+
+  .search-bar,
+  .form-footer {
+    grid-template-columns: 1fr;
+  }
+
+  .note-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .note-card {
+    min-height: 0;
+  }
+}
